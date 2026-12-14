@@ -22,7 +22,7 @@ app = Flask(__name__)
 # CONFIGURATION
 # ==================================================
 
-BOT_ID = "252348b5440a84c573816575c1"
+BOT_ID = "fd431ce7b937421711245e6d6e"
 
 # Hax now talks mostly from its big prebuilt library.
 # The AI is OFF by default. To turn it on, set USE_AI=1 in Render
